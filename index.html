@@ -52,66 +52,102 @@
     .section-intro { color: var(--muted); margin: 0 0 28px; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
     .card {
-  padding: 24px;
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  min-width: 0;
-}
+      padding: 24px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      min-width: 0;
+    }
 
-#projects .card {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-}
+    #projects .card {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
 
-#projects .card .tag {
-  font-family: inherit;
-  font-size: 12px;
-  line-height: 1.5;
-  font-weight: 500;
-  margin: 4px 4px 8px 0;
-  padding: 4px 9px;
-  max-width: 100%;
-}
+    #projects .card .tag {
+      font-family: inherit;
+      font-size: 12px;
+      line-height: 1.5;
+      font-weight: 500;
+      margin: 4px 4px 8px 0;
+      padding: 4px 9px;
+      max-width: 100%;
+    }
 
-#projects .card h3 {
-  font-family: inherit;
-  font-size: 20px;
-  font-weight: 750;
-  line-height: 1.6;
-  letter-spacing: -0.4px;
-  margin: 0 0 16px;
-  overflow-wrap: break-word;
-}
+    #projects .card h3 {
+      font-family: inherit;
+      font-size: 20px;
+      font-weight: 750;
+      line-height: 1.6;
+      letter-spacing: -0.4px;
+      margin: 0 0 16px;
+      overflow-wrap: break-word;
+    }
 
-#projects .card p {
-  font-family: inherit;
-  font-size: 16px;
-  font-weight: 400;
-  line-height: 1.8;
-  margin: 0 0 16px;
-  color: var(--muted);
-}
+    #projects .card p {
+      font-family: inherit;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.8;
+      margin: 0 0 16px;
+      color: var(--muted);
+    }
 
-#projects .card p strong {
-  font-weight: 700;
-  color: var(--muted);
-}
+    #projects .card p strong {
+      font-weight: 700;
+      color: var(--muted);
+    }
 
-#projects .card > a {
-  display: inline-block;
-  font-family: inherit;
-  font-size: 16px;
-  font-weight: 500;
-  line-height: 1.6;
-  margin-top: 4px;
-}
+    #projects .card > a {
+      display: inline-block;
+      font-family: inherit;
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 1.6;
+      margin-top: 4px;
+    }
+
+    /* Dashboard image preview */
+    #projects .project-preview {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 9px;
+      border: 1px solid var(--line);
+      margin: 8px 0 16px;
+    }
+
+    #projects .project-links {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-top: auto;
+    }
+
     .card p, .muted { color: var(--muted); }
-    .tag { display: inline-block; margin: 4px 4px 4px 0; padding: 4px 9px; border: 1px solid var(--line); border-radius: 20px; color: var(--accent); font-size: 12px; }
+    .tag {
+      display: inline-block;
+      margin: 4px 4px 4px 0;
+      padding: 4px 9px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      color: var(--accent);
+      font-size: 12px;
+    }
     .number { font-size: 24px; font-weight: 800; color: var(--accent); }
-    .contact-card { padding: 28px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); }
-    footer { padding: 28px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+    .contact-card {
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--panel);
+    }
+    footer {
+      padding: 28px 0;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
     @media (max-width: 600px) {
       .hero { padding: 60px 0; }
       .navlinks { gap: 12px; }
@@ -190,7 +226,7 @@
           <h3 style="margin-top:24px">Visualisation & statistics</h3>
           <span class="tag">Power BI</span><span class="tag">Data visualisation</span>
           <span class="tag">Hypothesis testing</span><span class="tag">Statistical analysis</span>
-          <span class="tag"> scikit-learn</span>
+          <span class="tag">scikit-learn</span>
           <h3 style="margin-top:24px">Business skills</h3>
           <span class="tag">KPI reporting</span><span class="tag">Trend analysis</span>
           <span class="tag">Data quality</span><span class="tag">Insight communication</span>
@@ -203,15 +239,15 @@
         <h2>Featured projects</h2>
         <p class="section-intro">A growing collection of analytics projects demonstrating my approach to business questions and data.</p>
         <div class="grid">
+
           <article class="card">
             <span class="tag">Machine Learning · Power BI</span>
             <h3>HR Employee Attrition Analysis</h3>
             <p>An academic project exploring employee attrition patterns, analysing possible contributing factors and presenting findings through visual reporting and predictive modelling.</p>
             <p><strong>Focus:</strong> Data preparation, exploratory analysis, statistical testing and model evaluation.</p>
             <a href="https://github.com/SumithKM/hr-employee-attrition-analysis" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a>
-            </article>
+          </article>
 
-            
           <article class="card">
             <span class="tag">Python · Data cleaning</span>
             <h3>E-commerce Customer Behaviour</h3>
@@ -220,23 +256,73 @@
             <a href="https://github.com/SumithKM/ecommerce-customer-behaviour" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a>
           </article>
 
+          <article class="card">
+            <span class="tag">Data Mining · Predictive Analytics</span>
+            <h3>Bank Marketing Data Mining</h3>
+            <p>An MSc project analysing bank marketing campaign data to investigate term-deposit subscriptions and compare predictive modelling approaches.</p>
+            <p><strong>Methods:</strong> Data preparation, feature selection, imputation and model evaluation using SAS Enterprise Miner.</p>
+            <a href="https://github.com/SumithKM/bank-marketing-data-mining" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a>
+          </article>
 
-<article class="card">
-  <span class="tag">Data Mining · Predictive Analytics</span>
-  <h3>Bank Marketing Data Mining</h3>
-  <p>An MSc project analysing bank marketing campaign data to investigate term-deposit subscriptions and compare predictive modelling approaches.</p>
-  <p><strong>Methods:</strong> Data preparation, feature selection, imputation and model evaluation using SAS Enterprise Miner.</p>
-  <a href="https://github.com/SumithKM/bank-marketing-data-mining" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a>
-</article>
+          <article class="card">
+            <span class="tag">Time Series · Forecasting</span>
+            <h3>Time Series Forecasting of Financial Data</h3>
+            <p>An MSc assignment exploring financial time-series data for investment forecasting, including trends, seasonality and stationarity.</p>
+            <p><strong>Finding:</strong> SARIMA achieved a MAPE of 32.60%, compared with 38.58% for ARIMA in the reported evaluation.</p>
+            <p><strong>Methods:</strong> Time-series decomposition, exponential smoothing, ARIMA, SARIMA and forecast evaluation.</p>
+            <a href="https://github.com/SumithKM/time-series-financial-forecasting" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a>
+          </article>
 
-<article class="card">
-  <span class="tag">Time Series · Forecasting</span>
-  <h3>Time Series Forecasting of Financial Data</h3>
-  <p>An MSc assignment exploring financial time-series data for investment forecasting, including trends, seasonality and stationarity.</p>
-  <p><strong>Finding:</strong> SARIMA achieved a MAPE of 32.60%, compared with 38.58% for ARIMA in the reported evaluation.</p>
-  <p><strong>Methods:</strong> Time-series decomposition, exponential smoothing, ARIMA, SARIMA and forecast evaluation.</p>
-  <a href="https://github.com/SumithKM/time-series-financial-forecasting" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a>
-</article>
+          <!-- Project 5: UK Retail Sales Dashboard -->
+          <article class="card">
+            <span class="tag">Microsoft Excel · Business Intelligence</span>
+            <h3>UK Retail Sales & Business Performance Dashboard</h3>
+
+            <p>
+              An interactive-style Excel business performance dashboard
+              analysing UK retail sales statistics from the Office for
+              National Statistics (ONS), exploring retail value, sales
+              volume, annual growth and online shopping trends.
+            </p>
+
+            <a href="https://raw.githubusercontent.com/SumithKM/uk-retail-sales-business-performance/main/uk-retail-dashboard.png"
+               target="_blank" rel="noopener noreferrer">
+              <img
+                class="project-preview"
+                src="https://raw.githubusercontent.com/SumithKM/uk-retail-sales-business-performance/main/uk-retail-dashboard.png"
+                alt="UK Retail Sales and Business Performance Excel Dashboard Preview"
+                loading="lazy">
+            </a>
+
+            <p>
+              <strong>Key indicators:</strong> Retail Value Index 109.3,
+              Annual Value Growth 5.5%, Retail Volume Index 103.3
+              and Internet Sales Share 28.3%.
+            </p>
+
+            <p>
+              <strong>Skills:</strong> Excel dashboards, KPI reporting,
+              trend analysis, sales channel comparison and data visualisation.
+            </p>
+
+            <div class="project-links">
+              <a href="https://github.com/SumithKM/uk-retail-sales-business-performance"
+                 target="_blank" rel="noopener noreferrer">
+                View project on GitHub ↗
+              </a>
+
+              <a href="https://raw.githubusercontent.com/SumithKM/uk-retail-sales-business-performance/main/UK_Retail_Sales_Business_Performance.xlsx"
+                 target="_blank" rel="noopener noreferrer">
+                Download Excel Workbook ↓
+              </a>
+
+              <a href="https://raw.githubusercontent.com/SumithKM/uk-retail-sales-business-performance/main/UK_Retail_Sales_Business_Performance_Dashboard.pdf"
+                 target="_blank" rel="noopener noreferrer">
+                View Dashboard PDF ↗
+              </a>
+            </div>
+          </article>
+
         </div>
       </div>
     </section>

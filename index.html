@@ -50,7 +50,12 @@
     section { padding: 60px 0; border-top: 1px solid var(--line); }
     h2 { font-size: 30px; margin: 0 0 12px; }
     .section-intro { color: var(--muted); margin: 0 0 28px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+    .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
     .card {
       padding: 24px;
       background: var(--panel);
@@ -240,40 +245,7 @@
         <p class="section-intro">A growing collection of analytics projects demonstrating my approach to business questions and data.</p>
         <div class="grid">
 
-          <article class="card">
-            <span class="tag">Machine Learning · Power BI</span>
-            <h3>HR Employee Attrition Analysis</h3>
-            <p>An academic project exploring employee attrition patterns, analysing possible contributing factors and presenting findings through visual reporting and predictive modelling.</p>
-            <p><strong>Focus:</strong> Data preparation, exploratory analysis, statistical testing and model evaluation.</p>
-            <a href="https://github.com/SumithKM/hr-employee-attrition-analysis" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a>
-          </article>
-
-          <article class="card">
-            <span class="tag">Python · Data cleaning</span>
-            <h3>E-commerce Customer Behaviour</h3>
-            <p>Analysis of one year of UK online retail transactions (541,909 rows). Cleaning uncovered two large orders cancelled within minutes, which would otherwise have distorted the product ranking and monthly revenue.</p>
-            <p><strong>Findings:</strong> £9.77M net product revenue, about 85% from the UK, and 65% of identified customers ordering more than once. Caveats are documented in the write-up.</p>
-            <a href="https://github.com/SumithKM/ecommerce-customer-behaviour" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a>
-          </article>
-
-          <article class="card">
-            <span class="tag">Data Mining · Predictive Analytics</span>
-            <h3>Bank Marketing Data Mining</h3>
-            <p>An MSc project analysing bank marketing campaign data to investigate term-deposit subscriptions and compare predictive modelling approaches.</p>
-            <p><strong>Methods:</strong> Data preparation, feature selection, imputation and model evaluation using SAS Enterprise Miner.</p>
-            <a href="https://github.com/SumithKM/bank-marketing-data-mining" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a>
-          </article>
-
-          <article class="card">
-            <span class="tag">Time Series · Forecasting</span>
-            <h3>Time Series Forecasting of Financial Data</h3>
-            <p>An MSc assignment exploring financial time-series data for investment forecasting, including trends, seasonality and stationarity.</p>
-            <p><strong>Finding:</strong> SARIMA achieved a MAPE of 32.60%, compared with 38.58% for ARIMA in the reported evaluation.</p>
-            <p><strong>Methods:</strong> Time-series decomposition, exponential smoothing, ARIMA, SARIMA and forecast evaluation.</p>
-            <a href="https://github.com/SumithKM/time-series-financial-forecasting" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a>
-          </article>
-
-          <!-- Project 5: UK Retail Sales Dashboard -->
+             <!-- Project 5: UK Retail Sales Dashboard -->
           <article class="card">
             <span class="tag">Microsoft Excel · Business Intelligence</span>
             <h3>UK Retail Sales & Business Performance Dashboard</h3>
@@ -322,6 +294,41 @@
               </a>
             </div>
           </article>
+
+          <article class="card">
+            <span class="tag">Machine Learning · Power BI</span>
+            <h3>HR Employee Attrition Analysis</h3>
+            <p>An academic project exploring employee attrition patterns, analysing possible contributing factors and presenting findings through visual reporting and predictive modelling.</p>
+            <p><strong>Focus:</strong> Data preparation, exploratory analysis, statistical testing and model evaluation.</p>
+            <a href="https://github.com/SumithKM/hr-employee-attrition-analysis" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a>
+          </article>
+
+          <article class="card">
+            <span class="tag">Python · Data cleaning</span>
+            <h3>E-commerce Customer Behaviour</h3>
+            <p>Analysis of one year of UK online retail transactions (541,909 rows). Cleaning uncovered two large orders cancelled within minutes, which would otherwise have distorted the product ranking and monthly revenue.</p>
+            <p><strong>Findings:</strong> £9.77M net product revenue, about 85% from the UK, and 65% of identified customers ordering more than once. Caveats are documented in the write-up.</p>
+            <a href="https://github.com/SumithKM/ecommerce-customer-behaviour" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a>
+          </article>
+
+          <article class="card">
+            <span class="tag">Data Mining · Predictive Analytics</span>
+            <h3>Bank Marketing Data Mining</h3>
+            <p>An MSc project analysing bank marketing campaign data to investigate term-deposit subscriptions and compare predictive modelling approaches.</p>
+            <p><strong>Methods:</strong> Data preparation, feature selection, imputation and model evaluation using SAS Enterprise Miner.</p>
+            <a href="https://github.com/SumithKM/bank-marketing-data-mining" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a>
+          </article>
+
+          <article class="card">
+            <span class="tag">Time Series · Forecasting</span>
+            <h3>Time Series Forecasting of Financial Data</h3>
+            <p>An MSc assignment exploring financial time-series data for investment forecasting, including trends, seasonality and stationarity.</p>
+            <p><strong>Finding:</strong> SARIMA achieved a MAPE of 32.60%, compared with 38.58% for ARIMA in the reported evaluation.</p>
+            <p><strong>Methods:</strong> Time-series decomposition, exponential smoothing, ARIMA, SARIMA and forecast evaluation.</p>
+            <a href="https://github.com/SumithKM/time-series-financial-forecasting" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a>
+          </article>
+
+       
 
         </div>
       </div>
